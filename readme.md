@@ -18,23 +18,6 @@
 
 ---
 
-## 📚 Table of Contents
-
-- [Why This Matters](#-why-this-matters)
-- [Business Goals](#-business-goals)
-- [How It Works](#-how-it-works)
-- [Features](#-features)
-- [Architecture](#-architecture-at-a-glance)
-- [Getting Started](#-getting-started)
-  - [Prerequisites](#prerequisites)
-  - [Setup Instructions](#setup-instructions)
-- [Usage Tips](#-usage-tips)
-- [Troubleshooting](#-troubleshooting)
-- [Roadmap](#-roadmap)
-- [License](#-license)
-
----
-
 ## ✨ Why This Matters
 
 - **Faster decisions**: Type a question; get **query + chart + short explanation** in seconds.
@@ -113,52 +96,52 @@ You can of course ask anything else in free-form.
 
 ## 🚀 Getting Started
 
-### Prerequisites
+### 0) Prerequisites
 
 - Python **3.10+**  
 - A **Google API Key**
 
-### Setup Instructions
+### 1) Setup Instructions
 
-**1) Clone the repository and create a virtual environment**
-
-# Clone the repo (not shown, assuming you have the files)
+**Clone the repository and create a virtual environment**
+```bash
 python -m venv .venv
+```
 
-## Activate the environment
+### 2) Activate the environment
 
 **Windows PowerShell**
-
+```bash
 powershell .\.venv\Scripts\Activate.ps1
-
+```
 **macOS / Linux**
-
+```bash
 source .venv/bin/activate
-
+```
 ---
 
-2) Install dependencies
+### 3) Install dependencies
+```bash
 pip install -r requirements.txt
-
+```
 ---
 
-3) Set your Google API Key
+### 4) Set your Google API Key
 
-Windows PowerShell (requires terminal restart)
-
+**Windows** PowerShell (requires terminal restart)
+```bash
 setx GOOGLE_API_KEY "your-api-key-here"
-
-
-macOS / Linux
-
+```
+**macOS / Linux**
+```bash
 export GOOGLE_API_KEY="your-api-key-here"
+```
 
-
-The default model is gemma-3-27b-it. You can change this in the app sidebar or by setting the GEMMA_MODEL environment variable.
+The default model is **gemma-3-27b-it**. You can change this in the app sidebar or by setting the GEMMA_MODEL environment variable.
 
 ---
 
-4) Place the dataset
+### 5) Place the dataset
 
 Ensure your dataset is located at ./data/walmart.csv.
 The expected CSV headers (case-insensitive) are:
@@ -167,9 +150,10 @@ Store, Date(dd-mm-yyyy), Weekly_Sales, Holiday_Flag, Temperature, Fuel_Price, CP
 
 ---
 
-5) Run the Streamlit app
+### 6) Run the Streamlit app
+```bash
 streamlit run app.py
-
+```
 Open the local URL printed in your terminal (e.g., http://localhost:8501).
 
 ---
@@ -216,3 +200,4 @@ MIT — see [`LICENSE`](LICENSE).
 **Arpad Bihami** — [LinkedIn](https://www.linkedin.com/in/arpadbihami)
 
 > Hiring‑manager note: this project is a sales & marketing copilot that lets non-technical teams ask plain-English questions and instantly get trusted, decision-ready answers—numbers, charts, and a brief takeaway.
+
